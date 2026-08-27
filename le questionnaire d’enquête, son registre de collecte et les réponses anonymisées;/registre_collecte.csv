@@ -1,0 +1,3 @@
+collecte_id,periode_debut,periode_fin,population_visée,mode_diffusion,nombre_reponses_recues,nombre_retenues,nombre_ecartees,raisons_ecart,consentement_obtenu,procedure_anonymisation,commentaires
+COLLECTE_001,2026-08-26,2026-08-26,Etudiants ISPM,Google Forms,20,20,0,Aucune,OUI,"Suppression nom, email, anonymisation des identifiants","Diffusion via groupes WhatsApp et email"
+COLLECTE_002,2026-08-26,2026-08-26,Professionnels diplomes ISPM,Google Forms,12,12,0,Aucune,OUI,"Suppression nom, email, anonymisation des identifiants","Diffusion via reseaux sociaux et bouche-a-oreille"

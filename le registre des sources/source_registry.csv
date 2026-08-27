@@ -1,0 +1,7 @@
+source_id,titre,origine,url,date_consultation,statut,type,donnees_extraites,limites,version
+SRC001,Site officiel ISPM - Filières,ISPM,https://www.ispm-edu.com/filieres.php,2026-08-26,OFFICIEL,site_web,"Noms des filières: IGGLIA, ISAIA, GCA, EMII","Descriptions sommaires uniquement",1.0
+SRC002,Maquette IGGLIA (fichier utilisateur),ISPM,fourni par l'utilisateur,2026-08-26,INSTITUTIONNEL,manuel,"Matières IGGLIA: L2, L3, M1","Pas de L1",1.0
+SRC003,Maquette ISAIA (fichier utilisateur),ISPM,fourni par l'utilisateur,2026-08-26,INSTITUTIONNEL,manuel,"Matières ISAIA: L2, L3, M1","Pas de L1",1.0
+SRC004,Maquette GCA (fichier utilisateur),ISPM,fourni par l'utilisateur,2026-08-26,INSTITUTIONNEL,manuel,"Matières GCA: L2, L3, M1, M2","Complet",1.0
+SRC005,Maquette EMII (fichier utilisateur),ISPM,fourni par l'utilisateur,2026-08-26,INSTITUTIONNEL,manuel,"Matières EMII: L2, L3, M1, M2","Complet",1.0
+SRC006,Données DEMO - Acronymes,ISPM Demo,genere,2026-08-26,DEMO,csv,"CAE, GAFI, GPI, RO, CDS, RNA, MMC, TMM","Données de démonstration",1.0

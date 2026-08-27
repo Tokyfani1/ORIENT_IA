@@ -1,0 +1,33 @@
+respondent_id,role,math_score,physics_score,programming_score,statistics_score,biology_score,chemistry_score,management_score,mechanics_score,electronics_score,interest_data_science,interest_software,interest_networks,interest_ai,interest_robotics,interest_energy,interest_bio,interest_management,interest_architecture,interest_civil_engineering,programming_skill,analysis_skill,teamwork_skill,communication_skill,creativity_skill,projects_count,career_goal,preferred_environment,parcours_suivi,satisfaction,consentement,data_origin
+1,etudiant,14.5,12.0,16.0,13.0,10.0,11.0,15.0,8.0,7.0,8,9,6,7,4,5,3,6,2,3,7,8,9,8,7,3,Data Scientist,Bureau,IGGLIA,8,True,SURVEY
+2,professionnel,15.0,11.0,14.0,16.0,9.0,8.0,12.0,9.0,7.5,9,7,5,8,3,4,2,5,2,2,7,9,8,7,6,2,Data Analyst,Bureau,ISAIA,9,True,SURVEY
+3,etudiant,13.5,14.5,8.0,10.0,11.0,12.0,10.0,13.0,12.0,4,5,4,3,6,7,5,5,8,9,4,8,7,6,7,2,Civil Engineer,Terrain,GCA,7,True,SURVEY
+4,professionnel,12.0,13.5,9.0,9.5,8.0,9.0,11.0,15.0,14.0,3,4,3,2,7,8,3,4,5,7,5,7,8,6,7,3,Industrial Engineer,Mixte,EMII,8,True,SURVEY
+5,etudiant,16.0,10.0,15.0,14.0,9.0,8.0,13.0,7.0,6.0,9,8,5,8,3,4,2,5,2,2,8,9,8,7,6,3,Data Scientist,Bureau,ISAIA,9,True,SURVEY
+6,professionnel,14.0,13.0,12.0,11.0,10.0,9.0,14.0,10.0,11.0,6,7,5,5,6,7,4,6,5,6,6,8,7,7,6,4,Software Engineer,Bureau,IGGLIA,8,True,SURVEY
+7,etudiant,11.0,15.0,9.0,10.0,12.0,13.0,11.0,14.0,13.0,4,5,4,3,5,8,6,5,9,9,5,8,7,6,7,3,Civil Engineer,Terrain,GCA,7,True,SURVEY
+8,professionnel,13.0,14.0,10.0,12.0,8.0,7.0,12.0,16.0,15.0,3,4,3,2,8,9,3,4,6,8,5,7,8,6,7,4,Industrial Engineer,Mixte,EMII,9,True,SURVEY
+9,etudiant,18.0,9.0,17.0,16.0,8.0,7.0,11.0,6.0,5.0,10,8,6,10,3,4,2,6,2,2,9,10,8,8,7,4,Data Scientist,Bureau,ISAIA,10,True,SURVEY
+10,professionnel,12.0,10.0,16.0,13.0,7.0,6.0,15.0,8.0,7.0,7,9,7,6,3,3,3,8,3,3,8,8,9,8,7,3,Data Analyst,Bureau,IGGLIA,8,True,SURVEY
+11,etudiant,14.0,16.0,7.0,11.0,10.0,11.0,9.0,15.0,14.0,4,4,3,3,5,7,5,6,10,9,5,9,7,7,8,2,Architect,Terrain,GCA,8,True,SURVEY
+12,professionnel,11.0,14.0,8.0,10.0,9.0,10.0,10.0,16.0,15.0,3,3,2,2,6,8,4,5,8,8,5,8,8,6,8,3,Maintenance Engineer,Mixte,EMII,7,True,SURVEY
+13,etudiant,17.0,11.0,18.0,15.0,8.0,6.0,12.0,7.0,6.0,9,8,5,9,4,5,3,6,3,3,9,9,7,8,7,4,ML Engineer,Bureau,ISAIA,9,True,SURVEY
+14,professionnel,13.0,9.0,17.0,12.0,6.0,5.0,14.0,8.0,6.0,6,9,8,7,3,2,2,7,3,2,8,8,9,8,6,3,Developer,Bureau,IGGLIA,9,True,SURVEY
+15,etudiant,15.0,17.0,6.0,12.0,11.0,12.0,10.0,14.0,13.0,3,4,3,2,5,7,5,6,9,10,4,9,7,6,8,3,Urban Planner,Terrain,GCA,8,True,SURVEY
+16,professionnel,12.0,15.0,9.0,11.0,8.0,9.0,11.0,17.0,16.0,3,4,3,2,7,8,3,5,6,8,5,8,8,6,7,4,Industrial Automation,Mixte,EMII,8,True,SURVEY
+17,etudiant,19.0,10.0,16.0,18.0,7.0,6.0,10.0,5.0,5.0,10,8,5,10,4,3,3,5,2,3,8,10,8,8,7,4,Researcher,Bureau,ISAIA,10,True,SURVEY
+18,professionnel,14.0,11.0,18.0,14.0,8.0,7.0,13.0,9.0,7.0,6,9,7,8,4,3,3,6,3,2,9,8,9,8,6,4,Software Architect,Bureau,IGGLIA,9,True,SURVEY
+19,etudiant,13.0,18.0,5.0,10.0,12.0,13.0,9.0,16.0,15.0,3,3,2,2,5,8,5,5,9,9,4,9,8,6,8,3,Construction Manager,Terrain,GCA,7,True,SURVEY
+20,professionnel,11.0,16.0,8.0,9.0,7.0,8.0,12.0,17.0,16.0,3,3,2,2,7,9,3,5,5,8,4,8,8,6,7,4,Industrial Engineer,Mixte,EMII,8,True,SURVEY
+21,etudiant,16.0,12.0,15.0,17.0,9.0,8.0,13.0,8.0,7.0,8,7,5,9,4,4,3,6,2,3,8,9,8,7,7,4,Data Analyst,Bureau,ISAIA,8,True,SURVEY
+22,professionnel,15.0,10.0,17.0,13.0,7.0,6.0,16.0,8.0,6.0,6,9,8,7,3,3,2,8,2,2,9,8,9,8,6,4,Project Manager,Bureau,IGGLIA,9,True,SURVEY
+23,etudiant,14.0,16.0,5.0,11.0,13.0,12.0,10.0,15.0,14.0,3,4,3,2,5,7,6,6,9,10,4,9,8,6,8,3,Environmental Engineer,Terrain,GCA,7,True,SURVEY
+24,professionnel,13.0,15.0,8.0,10.0,9.0,8.0,11.0,18.0,17.0,3,4,3,2,7,9,4,5,6,8,5,8,8,6,7,4,Production Manager,Mixte,EMII,8,True,SURVEY
+25,etudiant,18.0,11.0,17.0,19.0,9.0,7.0,11.0,6.0,5.0,10,8,6,10,4,5,3,6,2,3,9,10,8,8,7,4,ML Researcher,Bureau,ISAIA,10,True,SURVEY
+26,professionnel,12.0,9.0,16.0,14.0,6.0,5.0,15.0,8.0,7.0,7,9,8,8,3,3,2,8,2,3,8,8,9,8,6,3,Team Lead,Bureau,IGGLIA,8,True,SURVEY
+27,etudiant,15.0,17.0,7.0,12.0,12.0,13.0,11.0,14.0,13.0,4,4,3,3,5,8,5,5,9,9,5,9,7,7,8,3,Structural Engineer,Terrain,GCA,8,True,SURVEY
+28,professionnel,12.0,14.0,9.0,10.0,8.0,9.0,12.0,16.0,15.0,3,4,3,2,7,9,4,5,6,8,5,8,8,6,7,4,Maintenance Manager,Mixte,EMII,9,True,SURVEY
+29,etudiant,17.0,10.0,16.0,16.0,10.0,8.0,12.0,7.0,6.0,9,8,5,9,4,4,3,6,3,3,8,9,7,8,7,4,Data Scientist,Bureau,ISAIA,9,True,SURVEY
+30,professionnel,14.0,12.0,17.0,13.0,8.0,7.0,14.0,9.0,7.0,7,9,7,8,3,3,2,7,3,3,8,8,9,8,6,4,CTO,Bureau,IGGLIA,9,True,SURVEY
+31,etudiant,13.0,17.0,6.0,11.0,11.0,12.0,10.0,15.0,14.0,4,4,3,3,5,7,6,6,9,9,5,9,7,7,8,3,Civil Engineer,Terrain,GCA,8,True,SURVEY
+32,professionnel,11.0,15.0,8.0,10.0,8.0,9.0,11.0,17.0,16.0,3,4,3,2,7,8,4,5,6,8,5,8,8,6,7,4,Industrial Manager,Mixte,EMII,8,True,SURVEY
